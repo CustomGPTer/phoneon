@@ -12,6 +12,27 @@
 
 PhoneOn stops the screen timing out and locking for 15 minutes, an hour or until you stop it, from widgets, a pull-down tile or the app, with a quiet Stop button in the pull-down panel. It never changes your phone's settings and has no internet permission.
 
+### Keeping it on
+
+- **One tap:** The big button, a home-screen widget or the pull-down tile. Tap again to stop.
+- **Timers:** 15 minutes, 30 minutes, 1 hour, 2 hours or until you stop it. All four timers can be changed.
+- **+15 minutes:** Need longer? Add 15 minutes from the app or the pull-down panel.
+- **Any app:** Works whatever is on screen: maps, recipes, documents, video calls, games.
+
+### Out of the way
+
+- **A quiet notification:** Only in the pull-down panel, with Stop and +15 min. No icon in the top bar, no sound, no pop-up.
+- **Three widgets:** A 1×1 switch, a 2×1 status showing when it ends, and a 4×1 bar of timers.
+- **Pull-down tile:** Switch PhoneOn on or off from quick settings. Hold it to open the app.
+- **Floating dot:** Optional. A small amber dot over your apps: tap to stop, drag to move.
+
+### Looks after itself
+
+- **Low-battery stop:** Turns off at 15% unless charging. Change the level, or switch it off.
+- **Stops with the power button:** Turn the screen off and PhoneOn stops, so it never runs on in a pocket.
+- **Auto in chosen apps:** Optional. Keeps the screen on while apps you choose are open, then lets it go.
+- **Auto while charging:** Optional. Keeps the screen on whenever the phone is plugged in.
+
 ## Download the PhoneOn APK
 
 - **Official download:** [torusapps.com/phoneon](https://torusapps.com/phoneon/), with the app's screens, release notes and privacy X-ray.
