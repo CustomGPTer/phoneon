@@ -25,6 +25,7 @@ PhoneOn stops the screen timing out and locking for 15 minutes, an hour or until
 - **Three widgets:** A 1×1 switch, a 2×1 status showing when it ends, and a 4×1 bar of timers.
 - **Pull-down tile:** Switch PhoneOn on or off from quick settings. Hold it to open the app.
 - **Floating dot:** Optional. A small amber dot over your apps: tap to stop, drag to move.
+- **Eleven languages:** English, French, Spanish, German, Italian, Portuguese (Brazil), Russian, Turkish, Hindi, Indonesian and Simplified Chinese. Pick one in Settings > Language, or choose Automatic to follow your phone.
 
 ### Looks after itself
 
